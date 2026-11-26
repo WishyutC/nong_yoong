@@ -21,6 +21,11 @@ Wake-word recognition is inactive during `RECORDING`, `THINKING`, and
 `SPEAKING`, preventing the robot from recognizing its own reply. Text mode can
 move directly from `IDLE` to `THINKING` for setup and API testing.
 
+## Nong Yoong output samples
+
+- [Nong Yoong voice sample 1 (WAV)](docs/samples/nong_yoong_1.wav)
+- [Nong Yoong voice sample 2 (WAV)](docs/samples/nong_yoong_2.wav)
+
 ## What is implemented
 
 - Versioned FastAPI server with liveness and dependency readiness checks
